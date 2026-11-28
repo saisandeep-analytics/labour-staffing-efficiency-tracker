@@ -1,5 +1,7 @@
 # Labour & Staffing Efficiency Tracker | Power BI
 
+![Dashboard Overview](Dashboard_Overview.png)
+
 ## Project Overview
 
 The Labour & Staffing Efficiency Tracker is a Power BI dashboard designed to analyse restaurant labour performance, staffing efficiency, hourly sales patterns, and scheduling accuracy across two restaurant locations.
@@ -26,6 +28,16 @@ The dashboard allows users to switch between these two reporting periods and ana
 
 All data used in this portfolio project is fictional and created for demonstration purposes. It does not represent actual restaurant operating results.
 
+## Dashboard Preview
+
+### Winter Performance
+
+![Winter Performance](Winter_Performance.png)
+
+### Summer Performance
+
+![Summer Performance](Summer_Performance.png)
+
 ## Dashboard Features
 
 ### 1. Key Performance Indicators (KPIs)
@@ -37,8 +49,6 @@ The dashboard provides an overview of important labour and sales metrics:
 - Sales Per Man Hour (SPMH)
 - Schedule Variance (Hours)
 - Estimated Labour Leakage ($)
-
-These indicators help managers quickly understand overall restaurant performance.
 
 ### 2. Scheduled vs Actual Labour Hours by Day
 
@@ -54,7 +64,7 @@ This helps identify peak customer demand periods, staffing patterns, and potenti
 
 ### 4. Store Performance Comparison
 
-Compares Port Severn and Waubaushene across key operational metrics, including:
+Compares Port Severn and Waubaushene across key operational metrics:
 
 - Actual Labour Hours
 - Estimated Labour Leakage
@@ -62,8 +72,6 @@ Compares Port Severn and Waubaushene across key operational metrics, including:
 - Scheduled Labour Hours
 - SPMH
 - Total Sales
-
-This provides a clear view of the differences in operational performance between the two locations.
 
 ### 5. Dynamic Key Takeaways
 
@@ -79,13 +87,11 @@ The dashboard includes two dynamically generated sections:
 - Highlights scheduling variances and potential staffing concerns.
 - Provides practical recommendations based on the selected reporting period.
 
-The purpose is to help managers move beyond viewing numbers and understand what actions may be worth investigating.
-
 ### 6. Interactive Reporting
 
 The dashboard includes interactive controls for:
 
-- Selecting the reporting week (Winter or Summer).
+- Selecting the reporting period (Winter or Summer).
 - Filtering by restaurant location.
 - Exploring the operational performance of individual stores or both stores combined.
 
@@ -107,12 +113,9 @@ This dashboard demonstrates how restaurant managers can use operational reportin
 - Identify potential scheduling inefficiencies.
 - Make informed staffing and labour-management decisions.
 
-## Project Files
+## Project File
 
-- `Dashboard/` – Power BI dashboard file (.pbix).
-- `Screenshots/` – Dashboard screenshots and visual references.
-
-**Note:** The fictional sample dataset is used internally for this demonstration and is not included in this repository.
+**Power BI Dashboard:** [Download the Power BI Dashboard (.pbix)](./Weekly_Labour_Staffig_Tracker.pbix)
 
 ## Disclaimer
 
